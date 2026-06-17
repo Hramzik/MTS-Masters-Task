@@ -1,0 +1,14 @@
+plugins {
+    kotlin("jvm")
+    kotlin("plugin.spring")
+    id("org.springframework.boot")
+    id("io.spring.dependency-management")
+}
+
+dependencies {
+    implementation(project(":starter"))
+}
+
+kotlin {
+    jvmToolchain(21)
+}
